@@ -1,0 +1,22 @@
+#titulo{
+    background-color: rgb(255,213,162);
+    text-align: center;
+    color:black;
+    padding: 15px;
+    font-size: x-large;
+}
+#menu{
+    background-color:rgb(255,213,162);
+    text-align:center;
+    padding: 10px;
+}
+nav a{
+    text-decoration: none;
+    margin:0 5;
+}
+nav a:hover{
+    color:black;
+    background-color: rgb(255,213,162);
+    text-align: center;
+    margin-left: 250px;
+}
