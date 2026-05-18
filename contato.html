@@ -1,11 +1,58 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Empadas Deliciosas - Contato</title>
+    <link rel="stylesheet" href="CSS/index.css">
+    <link rel="stylesheet" href="CSS/contato.css">
 </head>
 <body>
-    
+
+    <div id="titulo">
+        <h1>Empadas Deliciosas</h1>
+    </div>
+
+    <nav id="menu">
+        <a href="home.html">Home</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="sobrenos.html">Sobre Nós</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+
+    <div class="container">
+        <h2>Contato</h2>
+
+        <form action="#" method="POST">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+            <label for="motivo">Motivo do Contato:</label>
+            <select id="motivo" name="motivo" required>
+                <option value="">Selecione</option>
+                <option value="elogio">Elogio</option>
+                <option value="sugestao">Sugestão</option>
+                <option value="reclamacao">Reclamação</option>
+                <option value="pedido">Pedido Especial</option>
+                <option value="outros">Outros</option>
+            </select>
+
+            <label for="email">E-Mail:</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+            <label for="assunto">Assunto:</label>
+            <textarea id="assunto" name="assunto" placeholder="Sua mensagem" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>© 2024 Empadas Deliciosas. Todos os direitos reservados.</p>
+        <p>Endereço: Rua Exemplo, 123, Bairro, Cidade - Estado, Brasil</p>
+        <p>Telefone: (11) 1234-5678</p>
+        <p>contato@empadasdeliciosas.com</p>
+    </footer>
+
 </body>
 </html>
